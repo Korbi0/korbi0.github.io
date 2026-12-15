@@ -2326,6 +2326,62 @@ window.Quarto = {
 };
 </script>
 
+<style type="text/css">
+.ob-callout {
+--callout-color: 8, 109, 221;
+--callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21.174%206.812a1%201%200%200%200-3.986-3.987L3.842%2016.174a2%202%200%200%200-.5.83l-1.321%204.352a.5.5%200%200%200%20.623.622l4.353-1.32a2%202%200%200%200%20.83-.497z%22/%3E%3Cpath%20d%3D%22m15%205%204%204%22/%3E%3C/svg%3E");
+background-color: rgba(var(--callout-color), 0.1);
+border-radius: 4px;
+padding: 12px 12px 12px 24px;
+margin: 1em 0;
+overflow: hidden;
+}
+.ob-callout-title {
+display: flex;
+align-items: center;
+gap: 6px;
+color: rgb(var(--callout-color));
+font-weight: 600;
+line-height: 1.3;
+list-style: none;
+}
+.ob-callout-title::-webkit-details-marker { display: none; }
+summary.ob-callout-title { cursor: pointer; }
+.ob-callout-title p { margin: 0; }
+.ob-callout-icon, .ob-callout-fold {
+flex: 0 0 auto;
+width: 18px;
+height: 18px;
+background-color: currentColor;
+-webkit-mask: var(--callout-icon) center / contain no-repeat;
+mask: var(--callout-icon) center / contain no-repeat;
+}
+.ob-callout-fold {
+-webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%2018%206-6-6-6%22/%3E%3C/svg%3E");
+mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%2018%206-6-6-6%22/%3E%3C/svg%3E");
+transition: transform 100ms ease-in-out;
+}
+details.ob-callout:not([open]) .ob-callout-fold { transform: rotate(0deg); }
+details.ob-callout[open] .ob-callout-fold { transform: rotate(90deg); }
+.ob-callout-content { padding-top: 0.6em; }
+.ob-callout-content > :last-child { margin-bottom: 0; }
+.ob-callout-content > :first-child { margin-top: 0; }
+.ob-callout[data-callout="note"] { --callout-color: 8, 109, 221; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21.174%206.812a1%201%200%200%200-3.986-3.987L3.842%2016.174a2%202%200%200%200-.5.83l-1.321%204.352a.5.5%200%200%200%20.623.622l4.353-1.32a2%202%200%200%200%20.83-.497z%22/%3E%3Cpath%20d%3D%22m15%205%204%204%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="abstract"] { --callout-color: 0, 191, 188; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20width%3D%228%22%20height%3D%224%22%20x%3D%228%22%20y%3D%222%22%20rx%3D%221%22%20ry%3D%221%22/%3E%3Cpath%20d%3D%22M16%204h2a2%202%200%200%201%202%202v14a2%202%200%200%201-2%202H6a2%202%200%200%201-2-2V6a2%202%200%200%201%202-2h2%22/%3E%3Cpath%20d%3D%22M12%2011h4%22/%3E%3Cpath%20d%3D%22M12%2016h4%22/%3E%3Cpath%20d%3D%22M8%2011h.01%22/%3E%3Cpath%20d%3D%22M8%2016h.01%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="info"] { --callout-color: 8, 109, 221; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M12%2016v-4%22/%3E%3Cpath%20d%3D%22M12%208h.01%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="todo"] { --callout-color: 8, 109, 221; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22m9%2012%202%202%204-4%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="tip"] { --callout-color: 0, 191, 188; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8.5%2014.5A2.5%202.5%200%200%200%2011%2012c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054%202-6%20.5%202.5%202%204.9%204%206.5%202%201.6%203%203.5%203%205.5a7%207%200%201%201-14%200c0-1.153.433-2.294%201-3a2.5%202.5%200%200%200%202.5%202.5z%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="success"] { --callout-color: 8, 185, 78; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="question"] { --callout-color: 236, 117, 0; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M9.09%209a3%203%200%200%201%205.83%201c0%202-3%203-3%203%22/%3E%3Cpath%20d%3D%22M12%2017h.01%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="warning"] { --callout-color: 236, 117, 0; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m21.73%2018-8-14a2%202%200%200%200-3.48%200l-8%2014A2%202%200%200%200%204%2021h16a2%202%200%200%200%201.73-3%22/%3E%3Cpath%20d%3D%22M12%209v4%22/%3E%3Cpath%20d%3D%22M12%2017h.01%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="failure"] { --callout-color: 233, 49, 71; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22/%3E%3Cpath%20d%3D%22m6%206%2012%2012%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="danger"] { --callout-color: 233, 49, 71; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2014a1%201%200%200%201-.78-1.63l9.9-10.2a.5.5%200%200%201%20.86.46l-1.92%206.02A1%201%200%200%200%2013%2010h7a1%201%200%200%201%20.78%201.63l-9.9%2010.2a.5.5%200%200%201-.86-.46l1.92-6.02A1%201%200%200%200%2011%2014z%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="bug"] { --callout-color: 233, 49, 71; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m8%202%201.88%201.88%22/%3E%3Cpath%20d%3D%22M14.12%203.88%2016%202%22/%3E%3Cpath%20d%3D%22M9%207.13v-1a3.003%203.003%200%201%201%206%200v1%22/%3E%3Cpath%20d%3D%22M12%2020c-3.3%200-6-2.7-6-6v-3a4%204%200%200%201%204-4h4a4%204%200%200%201%204%204v3c0%203.3-2.7%206-6%206%22/%3E%3Cpath%20d%3D%22M12%2020v-9%22/%3E%3Cpath%20d%3D%22M6.53%209C4.6%208.8%203%207.1%203%205%22/%3E%3Cpath%20d%3D%22M6%2013H2%22/%3E%3Cpath%20d%3D%22M3%2021c0-2.1%201.7-3.9%203.8-4%22/%3E%3Cpath%20d%3D%22M20.97%205c0%202.1-1.6%203.8-3.5%204%22/%3E%3Cpath%20d%3D%22M22%2013h-4%22/%3E%3Cpath%20d%3D%22M17.2%2017c2.1.1%203.8%201.9%203.8%204%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="example"] { --callout-color: 120, 82, 238; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2012h.01%22/%3E%3Cpath%20d%3D%22M3%2018h.01%22/%3E%3Cpath%20d%3D%22M3%206h.01%22/%3E%3Cpath%20d%3D%22M8%2012h13%22/%3E%3Cpath%20d%3D%22M8%2018h13%22/%3E%3Cpath%20d%3D%22M8%206h13%22/%3E%3C/svg%3E"); }
+.ob-callout[data-callout="quote"] { --callout-color: 158, 158, 158; --callout-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16%203a2%202%200%200%200-2%202v6a2%202%200%200%200%202%202%201%201%200%200%201%201%201v1a2%202%200%200%201-2%202%201%201%200%200%200-1%201v2a1%201%200%200%200%201%201%206%206%200%200%200%206-6V5a2%202%200%200%200-2-2z%22/%3E%3Cpath%20d%3D%22M5%203a2%202%200%200%200-2%202v6a2%202%200%200%200%202%202%201%201%200%200%201%201%201v1a2%202%200%200%201-2%202%201%201%200%200%200-1%201v2a1%201%200%200%200%201%201%206%206%200%200%200%206-6V5a2%202%200%200%200-2-2z%22/%3E%3C/svg%3E"); }
+
+mark, span.mark { background-color: rgba(255, 208, 0, 0.4); padding: 0 1px; border-radius: 2px; }
+</style>
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -2336,21 +2392,27 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#basic-model" id="toc-basic-model" class="nav-link active" data-scroll-target="#basic-model"><span class="header-section-number">1</span> Basic Model</a>
+  <li><a href="#basic-model" id="toc-basic-model" class="nav-link active" data-scroll-target="#basic-model"><span class="header-section-number">1</span> Basic Model</a></li>
+  <li><a href="#anchoring-the-parameters" id="toc-anchoring-the-parameters" class="nav-link" data-scroll-target="#anchoring-the-parameters"><span class="header-section-number">2</span> Anchoring the parameters</a>
   <ul class="collapse">
-  <li><a href="#pause-duration-t" id="toc-pause-duration-t" class="nav-link" data-scroll-target="#pause-duration-t"><span class="header-section-number">1.1</span> Pause duration <span class="math inline">\(T\)</span></a></li>
-  <li><a href="#number-of-researchers-n" id="toc-number-of-researchers-n" class="nav-link" data-scroll-target="#number-of-researchers-n"><span class="header-section-number">1.2</span> Number of researchers <span class="math inline">\(N\)</span></a></li>
-  <li><a href="#hyperbolic-saturation-of-trust" id="toc-hyperbolic-saturation-of-trust" class="nav-link" data-scroll-target="#hyperbolic-saturation-of-trust"><span class="header-section-number">1.3</span> Hyperbolic saturation of trust</a></li>
-  <li><a href="#finite-time-convergence-of-trust" id="toc-finite-time-convergence-of-trust" class="nav-link" data-scroll-target="#finite-time-convergence-of-trust"><span class="header-section-number">1.4</span> Finite-time convergence of trust</a></li>
-  <li><a href="#bottom-line-on-effects-of-dis-trust" id="toc-bottom-line-on-effects-of-dis-trust" class="nav-link" data-scroll-target="#bottom-line-on-effects-of-dis-trust"><span class="header-section-number">1.5</span> Bottom line on effects of (dis) trust</a></li>
+  <li><a href="#pause-duration-t" id="toc-pause-duration-t" class="nav-link" data-scroll-target="#pause-duration-t"><span class="header-section-number">2.1</span> Pause duration <span class="math inline">\(T\)</span></a></li>
+  <li><a href="#speed-up-factor-s" id="toc-speed-up-factor-s" class="nav-link" data-scroll-target="#speed-up-factor-s"><span class="header-section-number">2.2</span> Speed-up factor <span class="math inline">\(s\)</span></a></li>
+  <li><a href="#number-of-researchers-n" id="toc-number-of-researchers-n" class="nav-link" data-scroll-target="#number-of-researchers-n"><span class="header-section-number">2.3</span> Number of researchers <span class="math inline">\(N\)</span></a></li>
+  <li><a href="#amount-of-work-required-to-solve-alignment-x" id="toc-amount-of-work-required-to-solve-alignment-x" class="nav-link" data-scroll-target="#amount-of-work-required-to-solve-alignment-x"><span class="header-section-number">2.4</span> Amount of work required to solve alignment <span class="math inline">\(X\)</span></a></li>
   </ul></li>
-  <li><a href="#trying-out-some-parameter-values" id="toc-trying-out-some-parameter-values" class="nav-link" data-scroll-target="#trying-out-some-parameter-values"><span class="header-section-number">2</span> Trying out some parameter values</a>
+  <li><a href="#including-trust" id="toc-including-trust" class="nav-link" data-scroll-target="#including-trust"><span class="header-section-number">3</span> Including trust</a>
   <ul class="collapse">
-  <li><a href="#some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work" id="toc-some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work" class="nav-link" data-scroll-target="#some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work"><span class="header-section-number">2.1</span> Some point estimates for amount of work getting done, speed-up required for the plan to work</a></li>
-  <li><a href="#sampling-parameters-to-get-probability-estimates-for-success" id="toc-sampling-parameters-to-get-probability-estimates-for-success" class="nav-link" data-scroll-target="#sampling-parameters-to-get-probability-estimates-for-success"><span class="header-section-number">2.2</span> Sampling parameters to get probability estimates for success</a></li>
-  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">2.3</span> Conclusion</a></li>
+  <li><a href="#hyperbolic-saturation-of-trust" id="toc-hyperbolic-saturation-of-trust" class="nav-link" data-scroll-target="#hyperbolic-saturation-of-trust"><span class="header-section-number">3.1</span> Hyperbolic saturation of trust</a></li>
+  <li><a href="#finite-time-convergence-of-trust" id="toc-finite-time-convergence-of-trust" class="nav-link" data-scroll-target="#finite-time-convergence-of-trust"><span class="header-section-number">3.2</span> Finite-time convergence of trust</a></li>
+  <li><a href="#bottom-line-on-effects-of-dis-trust" id="toc-bottom-line-on-effects-of-dis-trust" class="nav-link" data-scroll-target="#bottom-line-on-effects-of-dis-trust"><span class="header-section-number">3.3</span> Bottom line on effects of (dis) trust</a></li>
   </ul></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">3</span> References</a></li>
+  <li><a href="#trying-out-some-parameter-values" id="toc-trying-out-some-parameter-values" class="nav-link" data-scroll-target="#trying-out-some-parameter-values"><span class="header-section-number">4</span> Trying out some parameter values</a>
+  <ul class="collapse">
+  <li><a href="#some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work" id="toc-some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work" class="nav-link" data-scroll-target="#some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work"><span class="header-section-number">4.1</span> Some point estimates for amount of work getting done, speed-up required for the plan to work</a></li>
+  <li><a href="#sampling-parameters-to-get-probability-estimates-for-success" id="toc-sampling-parameters-to-get-probability-estimates-for-success" class="nav-link" data-scroll-target="#sampling-parameters-to-get-probability-estimates-for-success"><span class="header-section-number">4.2</span> Sampling parameters to get probability estimates for success</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">4.3</span> Conclusion</a></li>
+  </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">5</span> References</a></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="arewe.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
 </div>
@@ -2396,14 +2458,25 @@ window.Quarto = {
 <p>If it is <span class="math inline">\(N\)</span> human researchers working on it, <span class="math inline">\(W(T) = NT\)</span>, so alignment gets solved if <span class="math inline">\(X &lt; NT\)</span>.</p>
 <p>Now suppose these researchers have access to AIs that speed up their work, e.g., by 10x. Then we expect them to solve alignment in one year. Call the speed up <span class="math inline">\(s \in [1, \infty)\)</span> then:</p>
 <p>We’ll solve alignment if <span class="math inline">\(X &lt; W(T) = N s T\)</span>.</p>
-<blockquote class="blockquote">
-<p>[!note]+ Speed-up is constant Note that, while the degree of trust researchers have in their tools (which will be added to the model in section [[#Including trust]]) may increase over the course of the work, because progress on alignment can be expected to give us better techniques for making existing AI trustworthy / for assessing the trustworthiness of existing AI, the speed-up factor <span class="math inline">\(s\)</span> is constant: This is because we stipulate the work being described here to take place during a pause on capabilities research. # Anchoring the parameters</p>
-</blockquote>
+<details class="ob-callout" data-callout="note" data-callout-type="note" open>
+<summary class="ob-callout-title"><span class="ob-callout-icon" aria-hidden="true"></span><span class="ob-callout-title-inner">
+Speed-up is constant
+</span><span class="ob-callout-fold" aria-hidden="true"></span></summary>
+<div class="ob-callout-content">
+<p>Note that, while the degree of trust researchers have in their tools (which will be added to the model in section <a href="#including-trust">Including trust</a>) may increase over the course of the work, because progress on alignment can be expected to give us better techniques for making existing AI trustworthy / for assessing the trustworthiness of existing AI, the speed-up factor <span class="math inline">\(s\)</span> is constant: This is because we stipulate the work being described here to take place during a pause on capabilities research.</p>
+</div>
+</details>
+</section>
+<section id="anchoring-the-parameters" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Anchoring the parameters</h1>
 <p>The following is some rough reasoning about the ranges we should expect the parameters, <span class="math inline">\(T, s, N, X\)</span> to lie in. For all of them, uncertainty is substantial, and plausible values will span orders of magnitude.</p>
-<section id="pause-duration-t" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="pause-duration-t"><span class="header-section-number">1.1</span> Pause duration <span class="math inline">\(T\)</span></h2>
+<section id="pause-duration-t" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="pause-duration-t"><span class="header-section-number">2.1</span> Pause duration <span class="math inline">\(T\)</span></h2>
 <p>The calculations here apply to broadly two classes of scenarios: A <a href="https://ai-2040.com/?choices=plan-a-root">“Plan A”</a> scenario, in which the safety work takes place during a coordinated pause; and a <a href="https://ai-2040.com/?choices=plan-c-root">“Plan C”</a> scenario, in which the leading company “burns their lead” by pausing capabilities research and throwing all their efforts into safety until the other companies (or China) catch up.</p>
-<p>In the first case, <span class="math inline">\(T\)</span> would plausibly be measured in years, in the second case, in months. ## Speed-up factor <span class="math inline">\(s\)</span></p>
+<p>In the first case, <span class="math inline">\(T\)</span> would plausibly be measured in years, in the second case, in months.</p>
+</section>
+<section id="speed-up-factor-s" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="speed-up-factor-s"><span class="header-section-number">2.2</span> Speed-up factor <span class="math inline">\(s\)</span></h2>
 <p>Depending on the level of capabilities at which the pause takes place, drastically different values for <span class="math inline">\(s\)</span> are plausible.</p>
 <p>METR recently estimated how much AI was accelerating Anthropic’s R&amp;D (as of their October 2026 report). They estimate the factor at which AI is currently speeding up improvements to capabilities at 2 (but note that this is an estimate of high uncertainty, and that for all they know the number might also be closer to 1.3 or 3) <span class="citation" data-cites="metr-2026-anthropic-ai-rd-acceleration-assessment">(<a href="#ref-metr-2026-anthropic-ai-rd-acceleration-assessment" role="doc-biblioref">METR 2026</a>)</span>.</p>
 <ul>
@@ -2434,47 +2507,71 @@ window.Quarto = {
 </ul>
 <p>I take the argument for “higher” to be somewhat stronger than the argument for “lower”, so the factor of 2 should be taken as a lower bound for how much AI currently speeds up safety research. Actual speed-up is likely much higher, both now, and in particular at a future point in time at which a pause might take place. I will therefore take a factor of 5 as the lower end of the range of speed-up factors I consider.</p>
 </section>
-<section id="number-of-researchers-n" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="number-of-researchers-n"><span class="header-section-number">1.2</span> Number of researchers <span class="math inline">\(N\)</span></h2>
+<section id="number-of-researchers-n" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="number-of-researchers-n"><span class="header-section-number">2.3</span> Number of researchers <span class="math inline">\(N\)</span></h2>
 <p>How many human researchers can we expect to be working on AI safety during the pause?</p>
 <p>To get a handle on what a plausible number of <span class="math inline">\(N\)</span> might be, let us first estimate the size of the field today. There isn’t very good publicly available data on this; the best systematic count I could find is Stephen <span class="citation" data-cites="mcaleese2025aisafety">McAleese (<a href="#ref-mcaleese2025aisafety" role="doc-biblioref">2025</a>)</span>’s <a href="https://www.lesswrong.com/posts/8QjAnWyuE9fktPRgS/ai-safety-field-growth-analysis-2025">AI Safety Field Growth Analysis 2025</a>, which, in late 2025, estimates 600 FTE working on technical AI safety (up from <a href="https://www.lesswrong.com/posts/mC3oeq62DWeqxiNBx/estimating-the-current-and-future-number-of-ai-safety">~300 in 2022</a>) and 500 FTE on non-technical AI safety (e.g. governance, advocacy etc.).</p>
 <p>He estimates exponential growth in number of FTEs at a 21% year-on-year growth rate. Extrapolating this, we would get ~700-750 technical FTE for late 2026, 850-900 FTE for late 2027.</p>
 <p>It seems plausible that the number of technical researchers at the leading lab, which could either continue to do safety research, or be repurposed to do so, during a “burning the lead” pause, would be of the same order of magnitude. So let us assume that number falls somewhere between 400 and 2000.</p>
-<p>If, instead, the pause is globally coordinated with the purpose of improving safety, the number of researchers using the most advanced models to accelerate their safety research would likely be much larger, with plausible numbers between <span class="math inline">\(N \approx 10^3\)</span> and <span class="math inline">\(N \approx 10^5\)</span>. ## Amount of work required to solve alignment <span class="math inline">\(X\)</span></p>
+<p>If, instead, the pause is globally coordinated with the purpose of improving safety, the number of researchers using the most advanced models to accelerate their safety research would likely be much larger, with plausible numbers between <span class="math inline">\(N \approx 10^3\)</span> and <span class="math inline">\(N \approx 10^5\)</span>.</p>
+</section>
+<section id="amount-of-work-required-to-solve-alignment-x" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="amount-of-work-required-to-solve-alignment-x"><span class="header-section-number">2.4</span> Amount of work required to solve alignment <span class="math inline">\(X\)</span></h2>
 <p>This is the hardest parameter to estimate, because no clear operationalisation of “having solved alignment” exists, let alone a measure for how close we currently are to achieving it, or how much progress has been made so far.</p>
 <p>Here are some potential ways of anchoring a number though:</p>
-<p><strong>Anchor 1: the effort spent so far (lower bound).</strong> If you are doing a task without a clear sense of how far along you are, a reasonable default expectation is that the total effort is of the same order of magnitude as the effort spent so far <span class="citation" data-cites="gott1993ImplicationsCopernican">(cf. “Gott’s rule,” <a href="#ref-gott1993ImplicationsCopernican" role="doc-biblioref">Gott 1993</a>)</span>. Extrapolating McAleese’s numbers backwards (604 FTE in 2025, 21% growth per year) gives roughly <strong>3,000–4,000 cumulative FTE-years</strong> of technical AI safety work up to the end of 2026. He notes that his method overestimates the early years, so the true number is probably somewhat lower. If alignment were as hard as this, it would take about another 4 years at the current size and growth of the field. - But we have a fairly strong signal that we are <em>not</em> close to completion: there is no agreed research programme that is expected to scale to superintelligence, and leading researchers expect that even large efforts might fail. So I take the effort so far as a <em>lower</em> bound, and consider multipliers of 10x to 1000x or more on top of it.</p>
+<p><strong>Anchor 1: the effort spent so far (lower bound).</strong> If you are doing a task without a clear sense of how far along you are, a reasonable default expectation is that the total effort is of the same order of magnitude as the effort spent so far <span class="citation" data-cites="gott1993ImplicationsCopernican">(cf. “Gott’s rule,” <a href="#ref-gott1993ImplicationsCopernican" role="doc-biblioref">Gott 1993</a>)</span>. Extrapolating McAleese’s numbers backwards (604 FTE in 2025, 21% growth per year) gives roughly <strong>3,000–4,000 cumulative FTE-years</strong> of technical AI safety work up to the end of 2026. He notes that his method overestimates the early years, so the true number is probably somewhat lower. If alignment were as hard as this, it would take about another 4 years at the current size and growth of the field.</p>
+<ul>
+<li>But we have a fairly strong signal that we are <em>not</em> close to completion: there is no agreed research programme that is expected to scale to superintelligence, and leading researchers expect that even large efforts might fail. So I take the effort so far as a <em>lower</em> bound, and consider multipliers of 10x to 1000x or more on top of it.</li>
+</ul>
 <p><strong>Anchor 2: comparison with large scientific/engineering projects.</strong> These are rough, order-of-magnitude figures. Well-scoped engineering megaprojects, where the underlying science was largely understood (Manhattan Project, Human Genome Project), took somewhere around <span class="math inline">\(10^4\)</span>–<span class="math inline">\(10^5\)</span> person-years of scientific and engineering labour. Problems that need genuinely new fundamental science can absorb a whole field for decades, without being solved (e.g. the unification of quantum mechanics and general relativity, which has plausibly already swallowed close to ~<span class="math inline">\(10^5\)</span> researcher-years without being solved - a couple thousand physicists have been at it for about 40 years). Alignment of superintelligence plausibly has elements of both.</p>
 <p><strong>Anchor 3: what the AI Futures Project implicitly assumes.</strong> In the <a href="https://ai-2040.com/supplements/comparing-possible-plans">AI 2040 comparison</a>, going from ~500 safety-researcher-years (Plan C) to ~1M (Plan A), with much more AI assistance and compute on top, only raises their median <span class="math inline">\(p(\text{alignment})\)</span> from 40% to 72%. A 2000x increase in labour buying ~30 percentage points implies a very wide distribution over <span class="math inline">\(X\)</span>, spanning many orders of magnitude. This fits with their statement on the <a href="https://ai-2040.com/supplements/plan-a-assumptions">Plan A assumptions</a> page that it’s both possible that “even without a major slowdown, we are able to solve the alignment problem” and that “even 10+ years of dedicated effort, with lots of AI assistance, won’t be enough”.</p>
 <p>Based on this, I will look at values of <span class="math inline">\(X\)</span> between <span class="math inline">\(3 \times 10^3\)</span> (“we are halfway there”) and <span class="math inline">\(10^7\)</span> (corresponding to roughly 3000 times as much work as what has been done so far still being needed).</p>
-<p>The next section discusses what happens if we add a parameter to the model representing the trust researchers can have in the models. It investigates different ways in which this can be modeled in some detail; the bottom line is that in the end, we get a “trust-based slow-down factor <span class="math inline">\(D\)</span>” whose range of plausible values is <span class="math inline">\([1, 2]\)</span>. If the details are not of interest, go straight to section [[#Trying out some parameter values]] # Including trust</p>
+<p>The next section discusses what happens if we add a parameter to the model representing the trust researchers can have in the models. It investigates different ways in which this can be modeled in some detail; the bottom line is that in the end, we get a “trust-based slow-down factor <span class="math inline">\(D\)</span>” whose range of plausible values is <span class="math inline">\([1, 2]\)</span>. If the details are not of interest, go straight to section <a href="#trying-out-some-parameter-values">Trying out some parameter values</a></p>
+</section>
+</section>
+<section id="including-trust" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Including trust</h1>
 <p>Suppose that we don’t necessarily trust the AI’s work and this slows the research down. We basically have this parameter <span class="math inline">\(\tau \in [0, 1]\)</span> which acts as a multiplier on the speed up. If we trust the AIs exactly as much as we would a human researcher, <span class="math inline">\(\tau = 1\)</span>. If we consider any work in which AIs were involved potentially infected by their unaligned scheming, and therefore useless, then <span class="math inline">\(\tau = 0\)</span>.</p>
 <p>The involvement of the AIs has a positive impact on the amount of safety work completed by the researchers working with the AI if <span class="math inline">\(\tau \cdot s &gt; 1\)</span>, and negative impact on the safety work completed if <span class="math inline">\(\tau \cdot s &lt; 1\)</span>.</p>
 <p>If we assumed <span class="math inline">\(\tau\)</span> to be constant, we would solve alignment if <span class="math inline">\(X &lt; W(T)= N T s  \tau\)</span></p>
 <p>But <span class="math inline">\(\tau\)</span> itself depends on the amount of alignment work completed so far (with diminishing returns):</p>
 <p>There are a couple of different assumptions we could make on the relationship between <span class="math inline">\(\tau\)</span> and <span class="math inline">\(W\)</span>. I first tried out hyperbolic saturation, which captures a dynamic where the amount of work needed to cut distrust in half grows exponentially. An issue with this is that <span class="math inline">\(\tau(t)\)</span> would never reach <span class="math inline">\(1\)</span>, even after alignment is solved.</p>
 <p>I therefore also calculated an alternative with finite-time convergence, which would allow us to assume that <span class="math inline">\(\tau(X)=1\)</span>.</p>
-</section>
-<section id="hyperbolic-saturation-of-trust" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="hyperbolic-saturation-of-trust"><span class="header-section-number">1.3</span> Hyperbolic saturation of trust</h2>
+<section id="hyperbolic-saturation-of-trust" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="hyperbolic-saturation-of-trust"><span class="header-section-number">3.1</span> Hyperbolic saturation of trust</h2>
 <p>Assume hyperbolic saturation, i.e. that <span class="math inline">\(\tau = \tau_0 + (1-\tau_0)\frac{W}{k+W}\)</span> where <span class="math inline">\(k\)</span> is the amount of work needed to close half the initial gap towards full trustworthiness, and each successive halving takes twice as much work as the previous one, and <span class="math inline">\(\tau_0\)</span> is the amount of trust we have in the AI at the beginning of the pause.</p>
-<blockquote class="blockquote">
-<p>[!note]- another possible alternative assumption Assuming hyperbolic saturation, noticeable gains in trustworthiness are still achieved after a lot of work has been done already. An alternative here could be to assume that <span class="math inline">\(\frac{d\tau}{dW} = \rho(1 - \tau)\)</span>, i.e. that each unit of work fills a fixed proportion <span class="math inline">\(\rho\)</span> of the remaining gap toward full trustworthiness. On this approach, we would experience exponential decay in untrustworthiness (instead of untrustworthiness decaying like <span class="math inline">\(1/W\)</span> as it does under the assumption of hyperbolic saturation), and later work does less to further improve trustworthiness (though we would still not reach full trust <span class="math inline">\(\tau=1\)</span> in finite time). Because of the close connection between trustworthiness and alignment itself, I think it makes sense to assume that there are still noticeable trustworthiness gains to be made late in the process</p>
-</blockquote>
+<details class="ob-callout" data-callout="note" data-callout-type="note">
+<summary class="ob-callout-title"><span class="ob-callout-icon" aria-hidden="true"></span><span class="ob-callout-title-inner">
+another possible alternative assumption
+</span><span class="ob-callout-fold" aria-hidden="true"></span></summary>
+<div class="ob-callout-content">
+<p>Assuming hyperbolic saturation, noticeable gains in trustworthiness are still achieved after a lot of work has been done already. An alternative here could be to assume that <span class="math inline">\(\frac{d\tau}{dW} = \rho(1 - \tau)\)</span>, i.e. that each unit of work fills a fixed proportion <span class="math inline">\(\rho\)</span> of the remaining gap toward full trustworthiness. On this approach, we would experience exponential decay in untrustworthiness (instead of untrustworthiness decaying like <span class="math inline">\(1/W\)</span> as it does under the assumption of hyperbolic saturation), and later work does less to further improve trustworthiness (though we would still not reach full trust <span class="math inline">\(\tau=1\)</span> in finite time). Because of the close connection between trustworthiness and alignment itself, I think it makes sense to assume that there are still noticeable trustworthiness gains to be made late in the process</p>
+</div>
+</details>
 <p>At every point in time <span class="math inline">\(t\)</span>, <span class="math inline">\(\tau(t)\)</span> affects the rate at which AI accelerates W. I.e., we have the following ODE</p>
 <p><span class="math inline">\(\frac{dW}{dt} = N s \tau(W) = N s (\tau_0 + (1 - \tau_0)\frac{W(t)}{k + W(t)}) = Ns\frac{\tau_0 k + W}{k + W}\)</span></p>
-<blockquote class="blockquote">
-<p>[!note]+ As written, this entails that for, say, <span class="math inline">\(\tau_0=0\)</span>, no work would ever get done. However, plausibly, if no trust in the AI exists at all, researchers would simply not use it and continue to go at the problem on their own. However, this won’t be a problem for the model, because scenarios where something like this would happen (i.e., where <span class="math inline">\(s\tau_0&lt;1\)</span>) are implausible and will therefore be excluded in our parameter estimates. For observe that AI safety researchers currently already use AI assistance, and must therefore assume that already <span class="math inline">\(\tau &gt; \frac{1}{s}\)</span>. Because of this, we should assume <span class="math inline">\(\tau_0 &gt; \frac{1}{s}\)</span></p>
-</blockquote>
-<blockquote class="blockquote">
-<p>[!note]- ODE calculations We have <span class="math inline">\(\frac{dW}{dt} = Ns\frac{\tau_0 k + W}{k + W}\)</span> <span class="math display">\[\begin{align*}\Leftrightarrow \frac{k+W}{\tau_0k+W}
+<details class="ob-callout" data-callout="note" data-callout-type="note" open>
+<summary class="ob-callout-title"><span class="ob-callout-icon" aria-hidden="true"></span><span class="ob-callout-title-inner">
+Note
+</span><span class="ob-callout-fold" aria-hidden="true"></span></summary>
+<div class="ob-callout-content">
+<p>As written, this entails that for, say, <span class="math inline">\(\tau_0=0\)</span>, no work would ever get done. However, plausibly, if no trust in the AI exists at all, researchers would simply not use it and continue to go at the problem on their own. However, this won’t be a problem for the model, because scenarios where something like this would happen (i.e., where <span class="math inline">\(s\tau_0&lt;1\)</span>) are implausible and will therefore be excluded in our parameter estimates. For observe that AI safety researchers currently already use AI assistance, and must therefore assume that already <span class="math inline">\(\tau &gt; \frac{1}{s}\)</span>. Because of this, we should assume <span class="math inline">\(\tau_0 &gt; \frac{1}{s}\)</span></p>
+</div>
+</details>
+<details class="ob-callout" data-callout="note" data-callout-type="note">
+<summary class="ob-callout-title"><span class="ob-callout-icon" aria-hidden="true"></span><span class="ob-callout-title-inner">
+ODE calculations
+</span><span class="ob-callout-fold" aria-hidden="true"></span></summary>
+<div class="ob-callout-content">
+<p>We have <span class="math inline">\(\frac{dW}{dt} = Ns\frac{\tau_0 k + W}{k + W}\)</span> <span class="math display">\[\begin{align*}\Leftrightarrow \frac{k+W}{\tau_0k+W}
 \frac{dW}{dt} &amp;= Ns\\
 \Leftrightarrow (1 + \frac{k(1-\tau_0)}{\tau_0k+W})\frac{dW}{dt} &amp;= Ns
 \\
 \Leftrightarrow (1 + \frac{k (1 - \tau_0)}{\tau_0k+W})dW &amp;= Ns dt\\
 \int \left( 1 + \frac{k (1 - \tau_0)}{\tau_0k+W}\right) dW &amp;= \int Nsdt\\
 W + k(1-\tau_0)\ln(\tau_0k+W) &amp;= Nst + C\end{align*}\]</span> To find <span class="math inline">\(C\)</span>, set <span class="math inline">\(W(0)=0\)</span>, i.e. <span class="math display">\[C = k(1-\tau_0)\ln(\tau_0k)\]</span> plugging this back in: <span class="math display">\[W + k(1-\tau_0)\ln\left(1+\frac{W}{\tau_0k}\right)=Nst\]</span> we see that the time it takes for <span class="math inline">\(w\)</span> amount of work to be completed can be expressed as <span class="math display">\[t(w) = \frac{1}{Ns}\left(w + k(1-\tau_0)\ln\left(1+\frac{w}{\tau_0k}\right)\right)\]</span></p>
-</blockquote>
+</div>
+</details>
 <p>The result of the ODE calculations is the following formula for the amount of time required to complete <span class="math inline">\(w\)</span> amount of work: <span class="math display">\[t(w) = \frac{1}{Ns}\left(w+ k(1-\tau_0)\ln\left(1 + \frac{w}{\tau_0k}\right)\right)\]</span> which means that alignment gets solved if <span class="math display">\[T &gt; t(X) = \frac{1}{Ns}\left(X+ k(1-\tau_0)\ln\left(1+\frac{X}{\tau_0k}\right)\right)\]</span> The time needed to solve alignment <span class="math inline">\(t(X)\)</span> is a sum of the time it would take to solve alignment with full trust, and the delay from the distrust: <span class="math display">\[t(X) = \frac{X}{Ns} + \frac{k(1-\tau_0)}{Ns}\ln\left(1 + \frac{X}{\tau_0k}\right)\]</span></p>
 <p>Since there is a relationship between trust and alignment, let us anchor <span class="math inline">\(k\)</span> to <span class="math inline">\(X\)</span> — introduce the parameter <span class="math inline">\(r\)</span> specifying what proportion of the work needed to solve alignment (<span class="math inline">\(X\)</span>) is needed to remove half of the initial distrust (i.e. <span class="math inline">\(r = \frac{k}{X}\)</span>; <span class="math inline">\(k = r X\)</span>).</p>
 <p>We then get <span class="math display">\[t(w) = \frac{1}{Ns}\left(w + rX(1-\tau_0)\ln\left(1 + \frac{w}{\tau_0 r X}\right)\right)\]</span> and the time needed to solve alignment is <span class="math display">\[t(X) = \frac{X}{Ns}(1 + r(1 - \tau_0)\ln(1 + \frac{1}{\tau_0 r}))\]</span> which we can read as: the required time to solve alignment is the time it would take to solve alignment if we could fully trust the AI, <span class="math inline">\(\frac{X}{Ns}\)</span>, times a “slowdown factor” <span class="math inline">\(D\)</span> stemming from distrust, and depending on <span class="math inline">\(\tau_0\)</span> and <span class="math inline">\(r\)</span>: <span class="math inline">\(D = 1 + r(1 - \tau_0)\ln\left(1 + \frac{1}{\tau_0 r}\right)\)</span>. If either <span class="math inline">\(r=0\)</span> or <span class="math inline">\(\tau_0=1\)</span>, <span class="math inline">\(D=1\)</span> and no slowdown takes place.</p>
@@ -2579,8 +2676,8 @@ W + k(1-\tau_0)\ln(\tau_0k+W) &amp;= Nst + C\end{align*}\]</span> To find <span 
 </table>
 <p>I think progress on alignment will increase trust in existing systems more quickly than it approaches a full solution to alignment of more powerful future systems. Therefore, assume <span class="math inline">\(r \leq 0.5\)</span> (i.e. removing half of the initial distrust in existing systems takes less than half the time it takes to solve alignment). It seems implausible that the trust of researchers in AI systems currently, or at the beginning of the pause, is lower than 1/5, which would mean that even if AI otherwise speeds up research by a factor of 5, researchers would still not consider them worth using because of their distrust in the outputs. We can therefore restrict ourselves to the upper right corner of the table - let’s say that on this model, plausible values of the slowdown factor <span class="math inline">\(D\)</span> range from 1.0 to 1.96.</p>
 </section>
-<section id="finite-time-convergence-of-trust" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="finite-time-convergence-of-trust"><span class="header-section-number">1.4</span> Finite-time convergence of trust</h2>
+<section id="finite-time-convergence-of-trust" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="finite-time-convergence-of-trust"><span class="header-section-number">3.2</span> Finite-time convergence of trust</h2>
 <p>To be able to capture the intuition that achieving full trust in current systems (<span class="math inline">\(\tau=1\)</span>) is strictly easier than solving alignment (which would entail being able to trust all future systems) and a necessary component of it (i.e., <span class="math inline">\(\tau(X)=1\)</span>), while still leaving open the possibility of diminishing returns of trust on work completed, now consider the following family of functions for <span class="math inline">\(\tau\)</span>: <span class="math display">\[\tau(W) =\begin{cases} 1 - (1-\tau_0)\left(1 - \frac{W}{X}\right)^q &amp;\text{if } 0 \leq W \leq X\\ 1 &amp;\text{if W }\geq X\end{cases}\]</span> where <span class="math inline">\(q=1\)</span> describes trust linearly approaching 1 as a solution to alignment is approached, and <span class="math inline">\(q&gt;1\)</span> describes diminishing returns of work on trust.</p>
 <p>(Note that <span class="math display">\[\frac{1 - \tau}{1-\tau_0} = \left(1 - \frac{W}{X}\right)^q\]</span> so the proportion of initial distrust that remains after <span class="math inline">\(W\)</span> amount of work is done is equal to the proportion of work that remains to solve alignment, raised to the power of <span class="math inline">\(q\)</span>)</p>
 <p>We can again express the parameter by its connection to the fraction of <span class="math inline">\(X\)</span> it takes to remove half of the initial distrust (call this, again, <span class="math inline">\(r\)</span>). Then <span class="math display">\[r = 1 - 2^{-1/q} \Leftrightarrow q = -\frac{\ln(2)}{\ln(1-r)}\]</span> The basic ODE describing the relationship between <span class="math inline">\(\tau\)</span> and <span class="math inline">\(W\)</span> remains the same, <span class="math display">\[\frac{dW}{dt}=Ns\tau(W)\]</span></p>
@@ -2667,16 +2764,16 @@ W + k(1-\tau_0)\ln(\tau_0k+W) &amp;= Nst + C\end{align*}\]</span> To find <span 
 <p>Assuming again <span class="math inline">\(r \leq 0.5\)</span> and <span class="math inline">\(\tau_0 \geq 0.2\)</span>, the range of values for <span class="math inline">\(D\)</span> we get is 1.0–2.01; again, not too far off from the range we observed on the assumption of hyperbolic saturation.</p>
 <p>Let us therefore assume the trust-based slowdown factor to lie somewhere between 1 and 2. A greater trust-based slowdown would mean that either initial distrust is so great that it slows down work by a factor of more than 5; or, trust would have to build more slowly than the solution of alignment itself (<span class="math inline">\(r &gt; 0.5\)</span>).</p>
 </section>
-<section id="bottom-line-on-effects-of-dis-trust" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="bottom-line-on-effects-of-dis-trust"><span class="header-section-number">1.5</span> Bottom line on effects of (dis) trust</h2>
+<section id="bottom-line-on-effects-of-dis-trust" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="bottom-line-on-effects-of-dis-trust"><span class="header-section-number">3.3</span> Bottom line on effects of (dis) trust</h2>
 <p>All of the above leads me to describe the time it takes to solve alignment, counted from the start of the pause (call it <span class="math inline">\(T^*\)</span>) as <span class="math display">\[T^*(X, N, s, D) = \frac{XD}{Ns}\]</span> where <span class="math inline">\(D\)</span> is the trust-based slowdown factor, which I estimate to lie between 1 and 2.</p>
 </section>
 </section>
-<section id="trying-out-some-parameter-values" class="level1" data-number="2">
-<h1 data-number="2"><span class="header-section-number">2</span> Trying out some parameter values</h1>
+<section id="trying-out-some-parameter-values" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Trying out some parameter values</h1>
 <p>Let <span class="math inline">\(W^* := \frac{NsT}{D}\)</span> denote the maximal amount of work we can expect to get done during a pause, be it a “burning the lead” (“Plan-C-style”) pause or a “globally coordinated” (“Plan-A-style”) pause. Here are some values for <span class="math inline">\(W^*\)</span> for different choices of <span class="math inline">\(N, T, s\)</span> and <span class="math inline">\(D\)</span>:</p>
-<section id="some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work" class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work"><span class="header-section-number">2.1</span> Some point estimates for amount of work getting done, speed-up required for the plan to work</h2>
+<section id="some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="some-point-estimates-for-amount-of-work-getting-done-speed-up-required-for-the-plan-to-work"><span class="header-section-number">4.1</span> Some point estimates for amount of work getting done, speed-up required for the plan to work</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 29%">
@@ -2785,8 +2882,8 @@ W + k(1-\tau_0)\ln(\tau_0k+W) &amp;= Nst + C\end{align*}\]</span> To find <span 
 </tbody>
 </table>
 </section>
-<section id="sampling-parameters-to-get-probability-estimates-for-success" class="level2" data-number="2.2">
-<h2 data-number="2.2" class="anchored" data-anchor-id="sampling-parameters-to-get-probability-estimates-for-success"><span class="header-section-number">2.2</span> Sampling parameters to get probability estimates for success</h2>
+<section id="sampling-parameters-to-get-probability-estimates-for-success" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sampling-parameters-to-get-probability-estimates-for-success"><span class="header-section-number">4.2</span> Sampling parameters to get probability estimates for success</h2>
 <p>We can also get probability estimates for either kind of pause to end with alignment having been solved by sampling the parameters spanning orders of magnitude (<span class="math inline">\(N, s, X\)</span>) log-uniformly, and sampling <span class="math inline">\(T, D\)</span> uniformly over the ranges discussed above, i.e.</p>
 <ul>
 <li><span class="math inline">\(s \in [5, 100]\)</span></li>
@@ -2850,18 +2947,20 @@ W + k(1-\tau_0)\ln(\tau_0k+W) &amp;= Nst + C\end{align*}\]</span> To find <span 
 </tbody>
 </table>
 </section>
-<section id="conclusion" class="level2" data-number="2.3">
-<h2 data-number="2.3" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">2.3</span> Conclusion</h2>
-<p>“Burning the lead” is unlikely to work unless solving alignment is about as easy as the research already completed on it - In a median “burning the lead” scenario, the amount of alignment work getting done is about as much as what the field has already done. - Only near the optimistic end of the ranges, i.e. <span class="math inline">\(2000\)</span> researchers, <span class="math inline">\(9\)</span> months, <span class="math inline">\(D=1\)</span> and a speed-up of <span class="math inline">\(100\)</span>, do more than <span class="math inline">\(10^5\)</span> additional researcher-years get done. - If <span class="math inline">\(X \approx 10^5\)</span>, and we assume middling values for <span class="math inline">\(N\)</span>, <span class="math inline">\(T\)</span> and <span class="math inline">\(D\)</span>, i.e. <span class="math inline">\(1000\)</span> researchers working for <span class="math inline">\(6\)</span> months with a trust-slowdown of <span class="math inline">\(1.5\)</span>, AI assistance would have to speed the researchers up by a factor of <span class="math inline">\(300\)</span> in order for them to solve alignment.</p>
+<section id="conclusion" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">4.3</span> Conclusion</h2>
+<p>“Burning the lead” is unlikely to work unless solving alignment is about as easy as the research already completed on it</p>
+<ul>
+<li>In a median “burning the lead” scenario, the amount of alignment work getting done is about as much as what the field has already done.</li>
+<li>Only near the optimistic end of the ranges, i.e. <span class="math inline">\(2000\)</span> researchers, <span class="math inline">\(9\)</span> months, <span class="math inline">\(D=1\)</span> and a speed-up of <span class="math inline">\(100\)</span>, do more than <span class="math inline">\(10^5\)</span> additional researcher-years get done.</li>
+<li>If <span class="math inline">\(X \approx 10^5\)</span>, and we assume middling values for <span class="math inline">\(N\)</span>, <span class="math inline">\(T\)</span> and <span class="math inline">\(D\)</span>, i.e. <span class="math inline">\(1000\)</span> researchers working for <span class="math inline">\(6\)</span> months with a trust-slowdown of <span class="math inline">\(1.5\)</span>, AI assistance would have to speed the researchers up by a factor of <span class="math inline">\(300\)</span> in order for them to solve alignment.</li>
+</ul>
 <p>A “Plan A”-style pause, on the other hand, has much better odds of ending with a solution for alignment on the table—unless <span class="math inline">\(X\)</span> is around or above <span class="math inline">\(10^6\)</span>.</p>
 </section>
 </section>
-<section id="references" class="level1 unnumbered" data-number="3">
-
-
-</section>
-
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">3 References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<section id="references" class="level1 unnumbered" data-number="5">
+<h1 class="unnumbered" data-number="5"><span class="header-section-number">5</span> References</h1>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-becker2025measuring" class="csl-entry" role="listitem">
 Becker, Joel, Nate Rush, Beth Barnes, and David Rein. 2025. <em>Measuring the Impact of Early-2025 <span>AI</span> on Experienced Open-Source Developer Productivity</em>. <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/</a>.
 </div>
@@ -2883,7 +2982,10 @@ McAleese, Stephen. 2025. <span>“<span>AI</span> Safety Field Growth Analysis 2
 <div id="ref-metr-2026-anthropic-ai-rd-acceleration-assessment" class="csl-entry" role="listitem">
 METR. 2026. <em>Independent Assessment of <span>AI R</span>&amp;<span>D</span> Acceleration at Anthropic in October 2026</em>. <a href="https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/">https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/</a>.
 </div>
-</div></section></div></main>
+</div>
+</section>
+
+</main>
 <!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
